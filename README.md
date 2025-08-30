@@ -34,7 +34,7 @@ git clone https://github.com/IAtta56/RAG-Chatbot.git
 
 cd RAG-Chatbot
 
-Alternatively, paste keys in the Admin Dashboard after login.
+paste keys in the Admin Dashboard after login.
 
 Run the App
 streamlit run app.py
