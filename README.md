@@ -1,110 +1,70 @@
-Author: Atta Ur Rehman
+# RAG-Based Chatbot
 
-GitHub: IAtta56
+A Retrieval-Augmented Generation (RAG) based chatbot with document processing capabilities, built with Streamlit and LangChain.
 
-A fully functional Retrieval-Augmented Generation (RAG) chatbot built with Streamlit and LangChain.
-This chatbot allows you to upload documents (Excel, PDF, TXT), build a knowledge base, and chat with it using advanced AI models such as OpenAI GPT, Anthropic Claude, and Groq Llama.
+## Features
 
-It is designed to be open-source and customizable, so you can deploy it for your own business or customers.
+- 🔒 Secure user authentication system
+- 📚 Document processing support (PDF, Excel, Text)
+- 🤖 RAG-based intelligent responses
+- 🎤 Voice input support
+- 🔊 Text-to-speech output
+- 👨‍💼 Admin dashboard for document management
+- 💾 SQLite database for data persistence
 
-✨ Features
+## Tech Stack
 
-Bring your own API keys (OpenAI, Anthropic, Groq)
+- Python 3.8+
+- Streamlit
+- LangChain
+- Ollama
+- FAISS
+- HuggingFace Transformers
+- PyMuPDF
+- pyttsx3
+- SpeechRecognition
 
-Upload and process Excel, PDF, and TXT files
+## Getting Started
 
-Build a FAISS-based knowledge base with HuggingFace embeddings
+1. Clone the repository
+```bash
+git clone https://github.com/yourusername/rag-chatbot.git
+cd rag-chatbot
+```
 
-Modern Streamlit chat UI
+2. Follow the setup instructions in [SETUP.md](SETUP.md)
 
-Admin dashboard to upload docs & manage API keys
+## Usage
 
-User authentication system (admin & signup/login)
+1. Login with admin credentials (default: admin/admin123)
+2. Upload documents to create knowledge base
+3. Start chatting with the AI assistant
 
-Voice input support (speech recognition)
+## Project Structure
 
-AI text-to-speech replies
+```
+rag-chatbot/
+├── RAG-Based Chatbot by Atta Ur Rehman.py
+├── requirements.txt
+├── SETUP.md
+├── README.md
+└── .gitignore
+```
 
-Deployable on local machine, Colab, or cloud servers
+## Security Notes
 
-📦 Installation
+- Change default admin credentials after first login
+- Keep your database file secure
+- Regular backups recommended
 
-Clone the Repository
-git clone https://github.com/IAtta56/RAG-Chatbot.git
+## License
 
-cd RAG-Chatbot
+This project is available for customization and use in your own projects.
 
-paste keys in the Admin Dashboard after login.
+## Author
 
-Run the App
-streamlit run app.py
+Created by [Atta Ur Rehman](https://github.com/IAtta56)
 
-If running on Colab or remote, expose it with cloudflared:
-!wget -q https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64
- -O /usr/local/bin/cloudflared
-!chmod +x /usr/local/bin/cloudflared
-!cloudflared tunnel --url http://localhost:8501
+## Support
 
-⚡ Usage
-
-Login as admin:
-
-Username: admin
-
-Password: admin123 (change after first login)
-
-Upload documents (Excel, PDF, TXT).
-
-Configure your API keys in the Admin Dashboard.
-
-Select your preferred provider and model (e.g., GPT-4o, Claude Sonnet, Llama-3.1-70B).
-
-Start chatting — The bot will answer using your uploaded documents.
-
-🛡️ Security Notes
-
-API keys are not hardcoded in this repo — you must provide your own.
-
-Do not commit .env or chatbot.db to GitHub (already in .gitignore).
-
-If you previously stored keys in the DB, rotate them.
-
-For production:
-
-Use a stronger DB (Postgres/MySQL)
-
-Store secrets in environment variables or a secret manager
-
-Run with HTTPS
-
-📂 Project Structure
-
-RAG-Chatbot/
-│── app.py # Main Streamlit app
-│── requirements.txt # Dependencies
-│── .env.example # Example env file
-│── .gitignore # Ignore DB & secrets
-│── README.md # Documentation
-
-🚀 Roadmap
-
-Add Dockerfile for easy deployment
-
-Add multi-tenant mode for SaaS use
-
-Add analytics (chat logs, usage stats)
-
-REST API endpoints for chatbot responses
-
-👨‍💻 Author
-
-Built with ❤️ by Atta Ur Rehman
-
-GitHub: IAtta56
-
-LinkedIn: iamatta
-
-📜 License
-
-This project is open-source and available under the MIT License.
-Feel free to fork, customize, and use it for your own projects.
+For issues and questions, visit the [GitHub repository](https://github.com/IAtta56)
